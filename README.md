@@ -1,269 +1,94 @@
-<div align="center">
 
-# Tamizharasan R
 
-**Cybersecurity · Full-Stack Development · Applied AI**
+\<h1 align="center">Tamizharasan R.\</h1>
 
-<a href="https://github.com/shinchxn">GitHub</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/tamizharasanravi/">LinkedIn</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://tamizharasan.vercel.app/">Portfolio</a>
+\<p align="center">
+&#x20; \<strong>Cybersecurity Enthusiast | Programmer | Technology Explorer\</strong>
+\</p>
 
-</div>
+\<p align="center">
+&#x20; Exploring cybersecurity, developing practical solutions and continuously learning new technologies.
+\</p>
 
 ---
 
-<table>
-<tr>
-<td width="62%" valign="top">
+### About Me
 
-## ABOUT
+I'm a Computer Science student primarily interested in cybersecurity and practical security technologies.
 
-I'm **Tamizharasan R** ([`@shinchxn`](https://github.com/shinchxn)), a cybersecurity-focused software developer building practical systems across **software engineering, application security, and AI/ML**.
-
-I focus on moving from problem definition to architecture, implementation, threat modeling, and deployment.
-
-My engineering philosophy:
-
-> **Build useful software → Understand how it fails → Make it resilient.**
-
-</td>
-
-<td width="38%" valign="top">
-
-### CURRENT
-
-```text
-HANDLE    @shinchxn
-STATUS    ● ACTIVE
-FOCUS     AppSec · Web Systems · ML
-MODE      Learn · Build · Audit
-```
-
-</td>
-</tr>
-</table>
+- Focused on exploring cybersecurity tools and security concepts.
+- Interested in programming and building practical applications.
+- Experimenting with different technologies through project development.
+- Exploring cryptography, artificial intelligence and quantum computing.
 
 ---
 
-## SELECTED PROJECTS
+### Cybersecurity
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Security Tools – Hands-on Practice**
 
-### 01 / [FORM2FACT](https://github.com/shinchxn)
-
-**AI & Automated Verification**
-
-Verification and structured data extraction pipeline built for rapid validation workflows.
-
-`Python` `FastAPI` `Automation`
-
-**Status:** Open Source
-
-</td>
-
-<td width="50%" valign="top">
-
-### 02 / [STREAMAHEAD](https://github.com/shinchxn)
-
-**Stream Network Intelligence**
-
-Early-warning system anticipating freshwater degradation using graph-based hydrological signals.
-
-`Python` `Graph Models` `ML`
-
-**Status:** Prototype
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 03 / [AQUASENTINEL](https://github.com/shinchxn)
-
-**Water Quality Anomaly Detection**
-
-Sensor-driven physical anomaly detection platform for monitoring urban water reservoirs.
-
-`Data Pipeline` `Scikit-Learn` `IoT`
-
-**Status:** Prototype
-
-</td>
-
-<td width="50%" valign="top">
-
-### 04 / [HAZARD-ZONE PLATFORM](https://github.com/shinchxn)
-
-**Geospatial Decision Support**
-
-Multi-hazard red zone classification and relocation site carrying capacity engine for vulnerable habitations.
-
-`GIS` `Decision Algorithms` `Next.js`
-
-**Status:** Prototype
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-### 05 / [CYBERSECURITY LABS](https://github.com/shinchxn)
-
-**Offensive & Defensive Security**
-
-Research and tooling on web security (OWASP Top 10), authentication flaws, API abuse vectors, network forensics, and competitive CTF writeups.
-
-`Web Security` `API Security` `Forensics` `CTF`
-
-**Status:** Continuous
-
-</td>
-</tr>
-</table>
+\<p align="left">
+&#x20; \<a href="[https://www.metasploit.com/](https://www.metasploit.com/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)" alt="Metasploit" />
+&#x20; \</a>
+&#x20; \<a href="[https://portswigger.net/burp](https://portswigger.net/burp)">
+&#x20;   \<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)" alt="Burp Suite" />
+&#x20; \</a>
+&#x20; \<a href="[https://nmap.org/](https://nmap.org/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)" alt="Nmap" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## SECURITY ARCHITECTURE
+### Programming & Development
 
-```text
-APPLICATION SECURITY
-        ├── Web Security (OWASP Top 10, AuthN/AuthZ)
-        ├── API Hardening (Rate Limiting, Schema Validation, JWT)
-        ├── Network Forensics (PCAP Analysis, Packet Inspection)
-        └── Physical-Truth & Logic Validation (Invariants, Threat Modeling)
-```
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" alt="Python, JavaScript, HTML and CSS" />
+\</p>
 
----
+**Development Tools**
 
-## CAPABILITIES
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker](https://skillicons.dev/icons?i=git,github,docker)" alt="Git, GitHub and Docker" /> \</p>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+**Database**
 
-### SOFTWARE
-
-* React / Next.js
-* RESTful APIs
-* Supabase / PostgreSQL
-* Systems Programming (C)
-* Clean Architecture
-
-</td>
-
-<td width="33%" valign="top">
-
-### SECURITY
-
-* Web & API Security
-* Access Control / RBAC
-* Cryptographic Basics
-* PCAP Forensics
-* CTF Vulnerability Labs
-
-</td>
-
-<td width="33%" valign="top">
-
-### AI & DATA
-
-* Machine Learning
-* NumPy / Pandas
-* Scikit-Learn
-* Graph Modeling
-* Data Preprocessing
-
-</td>
-</tr>
-</table>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="MySQL" />
+\</p>
 
 ---
 
-## TECH STACK
+### Technologies Used in Projects
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,c,js,ts,react,nextjs,html,css,supabase,postgres,git,github,vscode,linux" alt="Tech Stack" />
-
-</div>
-
-<br>
-
-```text
-LANGUAGES       Python · C · JavaScript · TypeScript · SQL
-FRONTEND        React · Next.js · Tailwind CSS · HTML5
-BACKEND / DB    Node.js · REST APIs · Supabase · PostgreSQL
-DATA / AI       NumPy · Pandas · Scikit-Learn
-SECURITY        Burp Suite · Wireshark · Linux · OWASP Testing Frameworks
-```
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb](https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb)" alt="Node.js, FastAPI, PostgreSQL, Supabase and MongoDB" />
+\</p>
 
 ---
 
-## ACHIEVEMENTS
+### Currently Learning
 
-<table>
-<tr>
-<td align="center" width="33%">
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=typescript,react,nextjs](https://skillicons.dev/icons?i=typescript,react,nextjs)" alt="TypeScript, React and Next.js" />
+\</p>
 
-### 01
-
-**1ST POSITION**
-
-AI-Driven Cybersecurity
-Problem-to-Prototype Hackathon
-
-</td>
-
-<td align="center" width="33%">
-
-### 02
-
-**TOP 10 FINALIST**
-
-National / Inter-College
-Technical Hackathons
-
-</td>
-
-<td align="center" width="33%">
-
-### 03
-
-**CTF RANKINGS**
-
-Global Top Tier
-Competitive Security Labs
-
-</td>
-</tr>
-</table>
+- Machine Learning
 
 ---
 
-## FOCUS AREAS
+### Areas of Interest
 
-`Application Security` · `Defensive Engineering` · `Full-Stack Systems` · `Applied ML` · `Industrial & Physical Validation`
+- Cybersecurity
+- Cryptography
+- Artificial Intelligence
+- Quantum Computing
 
 ---
 
-<div align="center">
+### Connect With Me
 
-<a href="https://github.com/shinchxn">
-  <img src="https://img.shields.io/badge/GitHub-shinchxn-181717?style=flat-square&logo=github" alt="GitHub" />
-</a>
-&nbsp;
-<a href="https://linkedin.com">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://shinchxn.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel" alt="Portfolio" />
-</a>
+\<p>   \<a href="[https://tamizharasan.vercel.app](https://tamizharasan.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-252622?style=for-the-badge](https://img.shields.io/badge/Portfolio-Visit-252622?style=for-the-badge)" alt="Portfolio" />   \</a>   \<a href="[https://www.linkedin.com/in/tamizharasan-r-b6659537a/](https://www.linkedin.com/in/tamizharasan-r-b6659537a/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
 
-</div>
+\<p align="center">   \<i>Learn. Experiment. Build. Improve.\</i> \</p>
+
