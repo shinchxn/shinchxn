@@ -1,3 +1,5 @@
+
+
 # Tamizharasan R.
 
 \<p align="left">
@@ -82,4 +84,6 @@ Currently exploring cryptographic asset discovery, inventory and security analys
 
 ---
 
-\<p align="center">   \<sub>LEARN · EXPERIMENT · BUILD · IMPROVE\</sub> \</p>
+\<p align="center">
+&#x20; \<sub>LEARN · EXPERIMENT · BUILD · IMPROVE\</sub>
+\</p>
