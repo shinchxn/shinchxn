@@ -1,86 +1,73 @@
 # Tamizharasan R.
 
 <p align="left">
-  <strong>CYBERSECURITY · PROGRAMMING · TECHNOLOGY</strong>
+  <strong>CYBERSECURITY · SYSTEMS · SECURITY ENGINEERING</strong>
 </p>
 
-Computer Science student interested in cybersecurity, understanding how systems work, and building practical solutions.
+B.E. CSE (Cyber Security) student building practical security tools, cryptographic auditing systems, and defensive software.
 
-[Portfolio](https://tamizharasan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tamizharasan-r-b6659537a/)
+<p align="left">
+  <a href="https://tamizharasan.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-252622?style=flat-square&logo=vercel&logoColor=F7F5EF" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/tamizharasan-r-b6659537a/">
+    <img src="https://img.shields.io/badge/LinkedIn-C56B45?style=flat-square&logo=linkedin&logoColor=F7F5EF" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
-### About
+### Featured Work
 
-My primary focus is **Cybersecurity**, with an interest in exploring the security of applications, networks and digital systems.
+| Project | Focus | Description |
+| :--- | :--- | :--- |
+| **HeldSight** | Cryptography / CBOM | Automated Cryptography Bill of Materials (CBOM) and post-quantum TLS migration verification platform. |
+| **[DepVac](https://github.com/shinchxn/depvac)** | AppSec / AI Security | Automated dependency and AI-configuration security scanning agent. |
+| **LinkScry** | Phishing Defense | Android malicious-link triage system backed by an isolated headless sandbox. |
+| **[BriefReady](https://github.com/shinchxn/briefready)** | Web / Productivity | Scope-confirmation and project-brief analysis workspace for freelancers. |
 
-- Practising security concepts and testing tools in hands-on environments.
-- Exploring programming and software development.
-- Building projects that combine security and technology.
-- Exploring cryptography, artificial intelligence and quantum computing.
+---
 
-### Cybersecurity
+### Focus Areas
 
-<sub>TOOLS · HANDS-ON PRACTICE</sub>
+- **Application & Network Security** — Hands-on labs, packet analysis, and vulnerability testing.
+- **Cryptography & Post-Quantum Readiness** — Cryptographic asset discovery, TLS auditing, and inventory systems.
+- **Security Automation** — Building lightweight, open-source defensive tools and scanning workflows.
+- **AI & Quantum Exploration** — Investigating ML-assisted threat detection and quantum computing fundamentals.
 
-<p>
-  <a href="https://www.metasploit.com/">
-    <img src="https://img.shields.io/badge/Metasploit-C56B45?style=flat-square" alt="Metasploit"/>
-  </a>
-  <a href="https://portswigger.net/burp">
-    <img src="https://img.shields.io/badge/Burp%20Suite-C56B45?style=flat-square" alt="Burp Suite"/>
-  </a>
-  <a href="https://nmap.org/">
-    <img src="https://img.shields.io/badge/Nmap-C56B45?style=flat-square" alt="Nmap"/>
-  </a>
-</p>
+---
 
-### Programming
+### Technical Toolkit
 
-<sub>LANGUAGES · WEB TECHNOLOGIES</sub>
+<sub>SECURITY & HANDS-ON PRACTICE</sub>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML and CSS"/>
+  <a href="https://portswigger.net/burp"><img src="https://img.shields.io/badge/Burp_Suite-C56B45?style=flat-square" alt="Burp Suite" /></a>
+  <a href="https://nmap.org/"><img src="https://img.shields.io/badge/Nmap-C56B45?style=flat-square" alt="Nmap" /></a>
+  <a href="https://www.metasploit.com/"><img src="https://img.shields.io/badge/Metasploit-C56B45?style=flat-square" alt="Metasploit" /></a>
+  <a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-C56B45?style=flat-square" alt="Wireshark" /></a>
+  <a href="https://www.openssl.org/"><img src="https://img.shields.io/badge/OpenSSL-C56B45?style=flat-square" alt="OpenSSL" /></a>
 </p>
 
-### Development Environment
-
-<sub>TOOLS · DATABASE</sub>
+<sub>LANGUAGES & CORE ENVIRONMENT</sub>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,mysql" alt="Git, GitHub, Docker and MySQL"/>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,docker,linux,mysql" alt="Python, JavaScript, HTML, CSS, Git, GitHub, Docker, Linux, MySQL" />
 </p>
 
-### Technologies Used in Projects
-
-<sub>ADDITIONAL TECHNICAL EXPOSURE</sub>
+<sub>USED IN PROJECTS & CURRENTLY EXPLORING</sub>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb" alt="Node.js, FastAPI, PostgreSQL, Supabase and MongoDB"/>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,supabase,mongodb,ts,react,nextjs" alt="FastAPI, Node.js, PostgreSQL, Supabase, MongoDB, TypeScript, React, Next.js" />
 </p>
 
-### Current Project & Exploration
+---
 
-**HeldSight**
+### Beyond Code
 
-Automated Cryptography Bill of Materials (CBOM) Platform.
-
-Currently exploring cryptographic asset discovery, inventory and security analysis.
-
-**Areas of Exploration**
-
-- Cryptography and Post-Quantum Cryptography
-- Artificial Intelligence and Machine Learning
-- Quantum Computing
-- Application and Network Security
-
-### Currently Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=typescript,react,nextjs" alt="TypeScript, React and Next.js"/>
-</p>
-
-- Machine Learning
+- **CTFs & Labs:** Active competitor in Capture The Flag challenges (network forensics, PCAP analysis, web security, cryptography).
+- **Hackathons:** 1st Place — *AI-Driven Cyber Security Hackathon* · Top 10 — *EFOS Global Finance Hackathon* · Finalist/Round 2 qualifier across national engineering hackathons.
+- **Community:** IEEE Sensors Council student member.
 
 ---
 
