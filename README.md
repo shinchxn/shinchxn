@@ -1,10 +1,8 @@
-
-
 # Tamizharasan R.
 
-\<p align="left">
-&#x20; \<strong>CYBERSECURITY · PROGRAMMING · TECHNOLOGY\</strong>
-\</p>
+<p align="left">
+  <strong>CYBERSECURITY · PROGRAMMING · TECHNOLOGY</strong>
+</p>
 
 Computer Science student interested in cybersecurity, understanding how systems work, and building practical solutions.
 
@@ -23,41 +21,43 @@ My primary focus is **Cybersecurity**, with an interest in exploring the securit
 
 ### Cybersecurity
 
-\<sub>TOOLS · HANDS-ON PRACTICE\</sub>
+<sub>TOOLS · HANDS-ON PRACTICE</sub>
 
-\<p>
-&#x20; \<a href="[https://www.metasploit.com/](https://www.metasploit.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Metasploit-C56B45?style=flat-square](https://img.shields.io/badge/Metasploit-C56B45?style=flat-square)" alt="Metasploit"/>
-&#x20; \</a>
-&#x20; \<a href="[https://portswigger.net/burp](https://portswigger.net/burp)">
-&#x20;   \<img src="[https://img.shields.io/badge/Burp%20Suite-C56B45?style=flat-square](https://img.shields.io/badge/Burp%20Suite-C56B45?style=flat-square)" alt="Burp Suite"/>
-&#x20; \</a>
-&#x20; \<a href="[https://nmap.org/](https://nmap.org/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Nmap-C56B45?style=flat-square](https://img.shields.io/badge/Nmap-C56B45?style=flat-square)" alt="Nmap"/>
-&#x20; \</a>
-\</p>
+<p>
+  <a href="https://www.metasploit.com/">
+    <img src="https://img.shields.io/badge/Metasploit-C56B45?style=flat-square" alt="Metasploit"/>
+  </a>
+  <a href="https://portswigger.net/burp">
+    <img src="https://img.shields.io/badge/Burp%20Suite-C56B45?style=flat-square" alt="Burp Suite"/>
+  </a>
+  <a href="https://nmap.org/">
+    <img src="https://img.shields.io/badge/Nmap-C56B45?style=flat-square" alt="Nmap"/>
+  </a>
+</p>
 
 ### Programming
 
-\<sub>LANGUAGES · WEB TECHNOLOGIES\</sub>
+<sub>LANGUAGES · WEB TECHNOLOGIES</sub>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" alt="Python, JavaScript, HTML and CSS"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML and CSS"/>
+</p>
 
 ### Development Environment
 
-\<sub>TOOLS · DATABASE\</sub>
+<sub>TOOLS · DATABASE</sub>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker,mysql](https://skillicons.dev/icons?i=git,github,docker,mysql)" alt="Git, GitHub, Docker and MySQL"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,mysql" alt="Git, GitHub, Docker and MySQL"/>
+</p>
 
 ### Technologies Used in Projects
 
-\<sub>ADDITIONAL TECHNICAL EXPOSURE\</sub>
+<sub>ADDITIONAL TECHNICAL EXPOSURE</sub>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb](https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb)" alt="Node.js, FastAPI, PostgreSQL, Supabase and MongoDB"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb" alt="Node.js, FastAPI, PostgreSQL, Supabase and MongoDB"/>
+</p>
 
 ### Current Project & Exploration
 
@@ -76,14 +76,14 @@ Currently exploring cryptographic asset discovery, inventory and security analys
 
 ### Currently Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=typescript,react,nextjs](https://skillicons.dev/icons?i=typescript,react,nextjs)" alt="TypeScript, React and Next.js"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=typescript,react,nextjs" alt="TypeScript, React and Next.js"/>
+</p>
 
 - Machine Learning
 
 ---
 
-\<p align="center">
-&#x20; \<sub>LEARN · EXPERIMENT · BUILD · IMPROVE\</sub>
-\</p>
+<p align="center">
+  <sub>LEARN · EXPERIMENT · BUILD · IMPROVE</sub>
+</p>
