@@ -1,97 +1,85 @@
+# Tamizharasan R.
 
-<h1 align="center">Tamizharasan R.</h1>
+\<p align="left">
+&#x20; \<strong>CYBERSECURITY · PROGRAMMING · TECHNOLOGY\</strong>
+\</p>
 
-<p align="center">
-  <strong>CYBERSECURITY / PROGRAMMING / TECHNOLOGY</strong>
-</p>
+Computer Science student interested in cybersecurity, understanding how systems work, and building practical solutions.
 
-<p align="center">
-  Exploring security, understanding systems and building practical solutions.
-</p>
-
-<p align="center">
-  <a href="https://tamizharasan.vercel.app">PORTFOLIO</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/tamizharasan-r-b6659537a/">LINKEDIN</a>
-</p>
+[Portfolio](https://tamizharasan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tamizharasan-r-b6659537a/)
 
 ---
 
-### 01 — About
+### About
 
-Computer Science student with a primary interest in **Cybersecurity**.
+My primary focus is **Cybersecurity**, with an interest in exploring the security of applications, networks and digital systems.
 
-- Exploring practical security testing and security concepts.
-- Programming and developing applications.
-- Experimenting with technologies through project development.
-- Interested in cryptography, artificial intelligence and quantum computing.
+- Practising security concepts and testing tools in hands-on environments.
+- Exploring programming and software development.
+- Building projects that combine security and technology.
+- Exploring cryptography, artificial intelligence and quantum computing.
 
----
+### Cybersecurity
 
-### 02 — Cybersecurity
+\<sub>TOOLS · HANDS-ON PRACTICE\</sub>
 
-<sub>SECURITY TOOLS / HANDS-ON PRACTICE</sub>
+\<p>
+&#x20; \<a href="[https://www.metasploit.com/](https://www.metasploit.com/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Metasploit-C56B45?style=flat-square](https://img.shields.io/badge/Metasploit-C56B45?style=flat-square)" alt="Metasploit"/>
+&#x20; \</a>
+&#x20; \<a href="[https://portswigger.net/burp](https://portswigger.net/burp)">
+&#x20;   \<img src="[https://img.shields.io/badge/Burp%20Suite-C56B45?style=flat-square](https://img.shields.io/badge/Burp%20Suite-C56B45?style=flat-square)" alt="Burp Suite"/>
+&#x20; \</a>
+&#x20; \<a href="[https://nmap.org/](https://nmap.org/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Nmap-C56B45?style=flat-square](https://img.shields.io/badge/Nmap-C56B45?style=flat-square)" alt="Nmap"/>
+&#x20; \</a>
+\</p>
 
-<p>
-  <a href="https://www.metasploit.com/">
-    <img src="https://img.shields.io/badge/Metasploit-C56B45?style=flat-square" alt="Metasploit"/>
-  </a>
-  <a href="https://portswigger.net/burp">
-    <img src="https://img.shields.io/badge/Burp%20Suite-C56B45?style=flat-square" alt="Burp Suite"/>
-  </a>
-  <a href="https://nmap.org/">
-    <img src="https://img.shields.io/badge/Nmap-C56B45?style=flat-square" alt="Nmap"/>
-  </a>
-</p>
+### Programming
 
----
+\<sub>LANGUAGES · WEB TECHNOLOGIES\</sub>
 
-### 03 — Programming
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" alt="Python, JavaScript, HTML and CSS"/>
+\</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML, CSS"/>
-</p>
+### Development Environment
 
-### 04 — Development Tools
+\<sub>TOOLS · DATABASE\</sub>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker" alt="Git, GitHub, Docker"/>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker,mysql](https://skillicons.dev/icons?i=git,github,docker,mysql)" alt="Git, GitHub, Docker and MySQL"/> \</p>
 
-### 05 — Database
+### Technologies Used in Projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
-</p>
+\<sub>ADDITIONAL TECHNICAL EXPOSURE\</sub>
 
----
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb](https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb)" alt="Node.js, FastAPI, PostgreSQL, Supabase and MongoDB"/>
+\</p>
 
-### 06 — Technologies Used in Projects
+### Current Project & Exploration
 
-<sub>ADDITIONAL TECHNOLOGY EXPOSURE</sub>
+**HeldSight**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb" alt="Node.js, FastAPI, PostgreSQL, Supabase, MongoDB"/>
-</p>
+Automated Cryptography Bill of Materials (CBOM) Platform.
 
----
+Currently exploring cryptographic asset discovery, inventory and security analysis.
 
-### 07 — Currently Learning
+**Areas of Exploration**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=typescript,react,nextjs" alt="TypeScript, React, Next.js"/>
-</p>
+- Cryptography and Post-Quantum Cryptography
+- Artificial Intelligence and Machine Learning
+- Quantum Computing
+- Application and Network Security
+
+### Currently Learning
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=typescript,react,nextjs](https://skillicons.dev/icons?i=typescript,react,nextjs)" alt="TypeScript, React and Next.js"/>
+\</p>
 
 - Machine Learning
 
 ---
 
-### 08 — Areas of Interest
-
-Cybersecurity · Cryptography · Artificial Intelligence · Quantum Computing
-
----
-
-<p align="center">
-  <sub>LEARN &nbsp; · &nbsp; EXPERIMENT &nbsp; · &nbsp; BUILD &nbsp; · &nbsp; IMPROVE</sub>
-</p>
+\<p align="center">   \<sub>LEARN · EXPERIMENT · BUILD · IMPROVE\</sub> \</p>
